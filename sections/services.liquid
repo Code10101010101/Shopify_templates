@@ -1,0 +1,28 @@
+<section class="services-section">
+  <div class="container">
+    <h2>{{ 'Our Services' | t }}</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <img src="{{ 'service1.jpg' | asset_url }}" alt="Personal Training">
+        <h3>{{ 'Personal Training' | t }}</h3>
+        <p>{{ 'Customized one-on-one training sessions with expert coaches.' | t }}</p>
+      </div>
+      <div class="service-card">
+        <img src="{{ 'service2.jpg' | asset_url }}" alt="Group Classes">
+        <h3>{{ 'Group Classes' | t }}</h3>
+        <p>{{ 'Engaging group workouts to keep you motivated and strong.' | t }}</p>
+      </div>
+      <div class="service-card">
+        <img src="{{ 'service3.jpg' | asset_url }}" alt="Nutrition Plans">
+        <h3>{{ 'Nutrition Plans' | t }}</h3>
+        <p>{{ 'Tailored meal plans to complement your fitness journey.' | t }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  gsap.utils.toArray(".service-card").forEach((card, i) => {
+    gsap.from(card, { duration: 1, y: 50, opacity: 0, delay: i * 0.3 });
+  });
+</script>

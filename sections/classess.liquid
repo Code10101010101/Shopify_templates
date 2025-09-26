@@ -1,0 +1,28 @@
+<section class="classes-section">
+  <div class="container">
+    <h2>{{ 'Our Classes' | t }}</h2>
+    <div class="classes-grid">
+      <div class="class-card">
+        <img src="{{ 'class1.jpg' | asset_url }}" alt="Yoga Class">
+        <h3>{{ 'Yoga' | t }}</h3>
+        <p>{{ 'Relax and strengthen your body with our yoga sessions.' | t }}</p>
+      </div>
+      <div class="class-card">
+        <img src="{{ 'class2.jpg' | asset_url }}" alt="HIIT Class">
+        <h3>{{ 'HIIT' | t }}</h3>
+        <p>{{ 'High-intensity interval training for maximum results.' | t }}</p>
+      </div>
+      <div class="class-card">
+        <img src="{{ 'class3.jpg' | asset_url }}" alt="Strength Training">
+        <h3>{{ 'Strength Training' | t }}</h3>
+        <p>{{ 'Build muscle and endurance with our guided sessions.' | t }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  gsap.utils.toArray(".class-card").forEach((card, i) => {
+    gsap.from(card, { duration: 1, y: 50, opacity: 0, delay: i * 0.3 });
+  });
+</script>

@@ -1,0 +1,20 @@
+<section class="hero-section">
+  <div class="hero-content">
+    <h1>{{ 'Welcome to GymForma' | t }}</h1>
+    <p>{{ 'Transform your body with expert trainers and dynamic classes.' | t }}</p>
+    <a href="/contact" class="cta-button">{{ 'Join Now' | t }}</a>
+  </div>
+  <div class="hero-image">
+    <img src="{{ 'hero-placeholder.jpg' | asset_url }}" alt="Gym Hero Image">
+  </div>
+</section>
+
+<!-- GSAP Animation -->
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    gsap.from(".hero-content h1", { duration: 1, y: -50, opacity: 0 });
+    gsap.from(".hero-content p", { duration: 1, y: 50, opacity: 0, delay: 0.5 });
+    gsap.from(".cta-button", { duration: 1, scale: 0.8, opacity: 0, delay: 1 });
+    gsap.from(".hero-image img", { duration: 1.2, x: 100, opacity: 0, delay: 0.8 });
+  });
+</script>

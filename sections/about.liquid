@@ -1,0 +1,13 @@
+<section class="about-section">
+  <div class="container">
+    <h2>{{ 'About Us' | t }}</h2>
+    <p>{{ 'GymForma is dedicated to helping you reach your fitness goals with expert trainers, modern equipment, and personalized programs.' | t }}</p>
+    <img src="{{ 'about-placeholder.jpg' | asset_url }}" alt="About Gym">
+  </div>
+</section>
+
+<script>
+  gsap.from(".about-section h2", { duration: 1, x: -50, opacity: 0 });
+  gsap.from(".about-section p", { duration: 1, x: 50, opacity: 0, delay: 0.5 });
+  gsap.from(".about-section img", { duration: 1, scale: 0.8, opacity: 0, delay: 0.8 });
+</script>

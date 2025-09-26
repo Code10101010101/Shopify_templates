@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="{{ request.locale }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ shop.name }} - {{ page_title }}</title>
+    <link rel="stylesheet" href="{{ 'style.css' | asset_url }}">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+    <script src="{{ 'main.js' | asset_url }}" defer></script>
+  </head>
+  <body class="{% if request.locale == 'ar' %}rtl{% endif %}">
+    {% section 'header' %}
+
+    <main>
+      {% section 'hero' %}
+      {% section 'about' %}
+      {% section 'services' %}
+      {% section 'trainers' %}
+      {% section 'classes' %}
+      {% section 'testimonials' %}
+      {% section 'contact' %}
+    </main>
+
+    {% section 'footer' %}
+  </body>
+</html>
